@@ -1,0 +1,5 @@
+{
+  "name": "Yin Yang Shockwave VFX Studio",
+  "description": "Interactive WebGL/Three.js port of the Unity URP Piloto Studio yy_Shockwave_1_alpha_soft particle system and UberFXSG shader.",
+  "requestFramePermissions": []
+}
